@@ -1,4 +1,6 @@
  BloomyzBotique2 wiki!
+ 
+
  WEB APPLICATION SITE :
 
    This an web-application site which is built using spring and hibernate which makes it database independent.                            
