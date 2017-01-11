@@ -1,9 +1,9 @@
  BloomyzBotique2 wiki!
  
 
- WEB APPLICATION SITE :
+ WEB APPLICATION :
 
-   This an web-application site which is built using spring and hibernate which makes it database independent.                            
+   This is  an web-application  which is built using spring and hibernate which makes it database independent.                            
    It is secured using Spring Security which satisfies all the modern security needs for a website.
    It has a role based access mechanism i.e Customer and Admin and also has a managemaent system for products.
  
